@@ -1,6 +1,6 @@
 // Guarda la app en el dispositivo para que funcione sin internet.
 // Si cambiás index.html, subí el número de versión para que se actualice.
-const CACHE = 'sorteo-escobar-v15';
+const CACHE = 'sorteo-escobar-v17';
 const ASSETS = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const PATHS = ASSETS.map(a => new URL(a, self.registration.scope).pathname);
 
